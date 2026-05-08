@@ -1,0 +1,294 @@
+---
+title: "Alemán para Javier"
+---
+
+## NIVEL 1.0 {.tabset .tabset-fade .tabset-pills}
+
+### Buchstaben
+
+Varias vocales y consonantes tienen sonidos diferentes en <span style="color:black">al</span><span style="color:red">em</span><span style="color:gold">án</span> en comparación con el <span style="color:red">es</span><span style="color:gold">pa</span><span style="color:red">ñol</span> A continuación, te dejo una **Liste** (lista) con las diferencias:
+
+|Vocal / Consonantes     |Sonido     |Comentario |
+|--------   |--------   |--------|
+| ä         | "e"       |
+| ö         | "oe"      |
+| ü         | "ue"      |
+| ie        | "iii larga" | solo se omite la e si es al final de la palabra
+| ei        | "ai"     |
+| eu / äu   | "oi"     |
+| er        | "ea"     |
+| ß         | "ss"        |       nunca empieza una palabra con ß     |
+| c         | "c/k"     | ca,que,qui,co,cu (poco común, palabras extranjeras) |
+| chs       | "x"  | 
+| g         | "g dura"  | ga,gue,gui,go,gu |
+| g         | "c"  | solo si es vocal + g al final de la palabra |
+| h         | "j suave" | no es muda |
+| j         | "y"       | 
+| k / ck    | "c/k"     | ca,que,qui,co,cu (muy común, lo que lo diferencia es si se alarga la vocal o no (regla anterior)) |
+| q         | "cv"      | siempre con la u     |
+| r         | "r vibrante" |
+| sch       | "sh"    |
+| sp        | "shp"   |
+| st        | "sht"   |
+| ch        | "j o sh suave"    |
+| v         | "f"         | 
+| w         | "v"         | 
+| z         | "ts"        | como en pizza     |
+
+
+**Beispiele (Ejemplos)**
+
+
+Mädchen _Medchen_ (chica)
+
+Junge _Yungue_ (Chico)
+
+Deutschland _Doitshland_ (Alemania)
+
+Spanien _Shpanien_ (España)
+
+Vogel _Fogel_ (Pájaro)
+
+Stein _Shtain_ (Piedra)
+
+Wie _Vii_ (Cómo)
+
+Die _Dii_ (La)
+
+Wer _Vea_ (Quién)
+
+Der _Dea_ (El)
+
+### Grußformen 
+
+|Deutsch |Español |
+|--------|--------|
+| Hallo      | Hola      |
+| Tschüss      | Adiós      |
+| Auf Wiedersehen      | Hasta luego      |
+| Bis bald      | Hasta pronto      |
+| Guten Morgen      | Buenos días      |
+| Guten Tag      | Buenos días      |
+| Guten Abend      | Buenas tardes      |
+| Gute Nacht      | Buenas noches      |
+| Entschuldigung      | Lo siento      |
+| Danke (schön) / Vielen Dank      | Gracias      |
+| Bitte (schön)      | De nada      |
+| Wie geht es dir? Wie gehts?      | ¿Qué tal?      |
+| (Sehr) gut und dir?      | (Muy) bien ¿y tú?      |
+| Mir geht es auch gut      | A mí también me va bien (auch=también)      |
+
+
+**Beispiele (Ejemplos)**
+
+```{r, echo=FALSE, out.width='60%'}
+knitr::include_graphics("Gespraech.PNG")
+```
+
+
+### Zahlen
+
+*von 0 zu 10*
+
+0 null _nul_
+
+1 <span style="color:blue">eins</span> _ains_
+
+2 <span style="color:blue">zwei</span> _zwai_
+
+3 <span style="color:blue">drei</span> _drai_
+
+4 <span style="color:blue">vier</span> _fiea_
+
+5 <span style="color:blue">fünf</span> _fünf_
+
+6 <span style="color:blue">sech</span><span style="color:purple">s</span> _sex_
+
+7 <span style="color:blue">sieb</span><span style="color:purple">en</span> _siiben_
+
+8 <span style="color:blue">acht</span> _ajt_
+
+9 <span style="color:blue">neun</span> _noin_
+
+10 <span style="color:red">zehn</span> _zeen_
+
+*von 11 zu 20*
+
+11 elf _elf_
+
+12 zwölf _zwoelf_
+
+13 <span style="color:blue">drei</span><span style="color:red">zehn</span> _draizeen_
+
+14 <span style="color:blue">vier</span><span style="color:red">zehn</span>
+_fieazeen_
+
+15 <span style="color:blue">fünf</span><span style="color:red">zehn</span> _fünfzeen_
+
+16 <span style="color:blue">sech</span><span style="color:red">zehn</span> _sexzeen_
+
+17 <span style="color:blue">sieb</span><span style="color:red">zehn</span> _sibzeen_
+
+18 <span style="color:blue">acht</span><span style="color:red">zehn</span> _ajtzeen_
+
+19 <span style="color:blue">neun</span><span style="color:red">zehn</span> _noinzeen_
+
+20 <span style="color:red">zwanz</span><span style="color:orange">ig</span> _zvanzic_
+
+
+### Pronomen
+
+- Ich (Yo)
+- Du/Sie (Tú/Usted)
+- Er (Él)
+- Sie (Ella)
+- Es (Lo)
+- Wir (Nosotros)
+- Ihr/Sie (Vosotros/Ustedes)
+- Sie (Ellos/Ellas)
+
+
+||Raíz verbal    |Sufijo   |
+|-|--------       |--------|
+|ich|mach           | -e      |
+|du|                | -st    |
+|er/sie/es|                | -t      |
+|wir|                | -en      |
+|ihr|                | -t      |
+|sie|                | -en      |
+
+
+**Regelmäßige Verben:**
+
+- Machen (hacer)
+- Spielen (jugar/"tocar instrumento")
+- Leben (vivir)
+- Drinken (beber)
+- Lernen (aprender)
+- Wohnen (residir)
+- Kommen (venir)
+- Kaufen (comprar)
+- Arbeiten (trabajar)
+- Sagen (decir)
+- Denken (pensar)
+- Lieben (querer "a algo / alguien")
+- Brauchen (necesitar)
+
+<p>Hallo! Mein Name ist Javier. Ich 
+  <select id="c1">
+    <option value="">-- elige --</option>
+    <option value="wohne">wohne</option> 
+    <option value="wohnst">wohnst</option>
+    <option value="wohnt">wohnt</option>
+    <option value="wohnen">wohnen</option>
+  </select> 
+  (vivo) in der Schweiz. Alejandro
+  <select id="c2">
+    <option value="">-- elige --</option>
+    <option value="wohne">wohne</option> 
+    <option value="wohnst">wohnst</option>
+    <option value="wohnt">wohnt</option>
+    <option value="wohnen">wohnen</option>
+  </select> 
+  (vive) in Deutschland. Wir
+  <select id="c3">
+    <option value="">-- elige --</option>
+    <option value="liebe">liebe</option> 
+    <option value="liebst">liebst</option>
+    <option value="liebt">liebt</option>
+    <option value="lieben">lieben</option>
+  </select> 
+  (queremos "amamos") Spanien. Ich
+  <select id="c4">
+    <option value="">-- elige --</option>
+    <option value="liebe">liebe</option> 
+    <option value="liebst">liebst</option>
+    <option value="liebt">liebt</option>
+    <option value="lieben">lieben</option>
+  </select> (quiero "amo") Deutsch zu lernen. Du
+  <select id="c5">
+    <option value="">-- elige --</option>
+    <option value="drinke">drinke</option> 
+    <option value="drinkst">drinkst</option>
+    <option value="drinkt">drinkt</option>
+    <option value="drinken">drinken</option>
+  </select> (bebes) Kaffee. Ihr
+  <select id="c6">
+    <option value="">-- elige --</option>
+    <option value="komme">komme</option> 
+    <option value="kommst">kommst</option>
+    <option value="kommt">kommt</option>
+    <option value="kommen">kommen</option>
+  </select> aus Frankreich (venís de Francia).
+</p>
+
+  <div id="res-c1" class="res">
+</div>
+
+  <div id="res-c2" class="res">
+</div>
+
+  <div id="res-c3" class="res">
+</div>
+
+ <div id="res-c4" class="res">
+</div>
+
+ <div id="res-c5" class="res">
+</div>
+
+ <div id="res-c6" class="res">
+</div>
+
+<button onclick="verificaTodo()">Comprobar todo</button>
+
+<script>
+function verifica(idSelect, respuestaCorrecta) {
+  const seleccion = document.getElementById(idSelect).value;
+  const resultado = document.getElementById('res-' + idSelect);
+  if (seleccion === "") {
+    resultado.innerHTML = "❗ Bitte wähle eine Option.";
+    resultado.style.color = "orange";
+  } else if (seleccion === respuestaCorrecta) {
+    resultado.innerHTML = "✅ Richtig!" Sehr gut!;
+    resultado.style.color = "green";
+  } else {
+    resultado.innerHTML = "❌ Falsch. Versuche es nochmal.";
+    resultado.style.color = "red";
+  }
+}
+
+function verificaTodo() {
+  verifica('c1', 'wohne');
+  verifica('c2', 'wohnt');
+  verifica('c3', 'lieben');
+  verifica('c4', 'liebe');
+  verifica('c5', 'drinkst');
+  verifica('c6', 'kommt');
+}
+</script>
+
+
+### W-Fragewörter
+
+```{r, echo=FALSE, out.width='60%'}
+knitr::include_graphics("Fragewoerter.PNG")
+```
+
+
+### Präpositionen
+
+- über
+- unter
+- vor
+- hinter
+- neben
+- zwischen
+- in
+- an
+
+
+```{r, echo=FALSE, out.width='60%'}
+knitr::include_graphics("Prepositionsimage.PNG")
+```
+

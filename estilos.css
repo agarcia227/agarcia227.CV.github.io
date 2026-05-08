@@ -1,0 +1,30 @@
+/* Fondo azul para la barra de navegación superior */
+.navbar {
+  background-color: #33416c !important;
+  border-color: #33416c;
+}
+
+/* Texto del navbar en blanco */
+.navbar .navbar-nav > li > a,
+.navbar .navbar-brand {
+  color: white !important;
+}
+
+/* Resaltar link activo en rojo */
+.navbar .navbar-nav > .active > a {
+  background-color: white !important;
+  color: #33416c !important;
+}
+
+/* Color azul para la tabla de contenido flotante */
+#TOC {
+  border-left: 4px solid #33416c;
+}
+
+#TOC a {
+  color: #33416c;
+}
+
+#TOC a:hover {
+  color: #33416c;
+}
