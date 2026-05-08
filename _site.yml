@@ -1,0 +1,23 @@
+name: "my-website"
+output_dir: "."
+navbar:
+  title: "Alemán para Javi :)"
+  left:
+    - text: "Intro"
+      href: index.html
+    - text: "Nivel 1"
+      href: while.html
+    - text: "Mapa"
+      href: about.html
+      
+output:
+  html_document:
+    theme: journal          
+    highlight: tango     
+    toc: true              
+    toc_depth: 2
+    toc_float: 
+      collapsed: true
+    number_sections: true
+    df_print: paged
+    css: estilos.css

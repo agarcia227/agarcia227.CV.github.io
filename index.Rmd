@@ -1,0 +1,48 @@
+---
+title: "Hallo Javierins!"
+
+output:
+  html_document:
+    theme: journal          
+    highlight: tango     
+    toc: false              
+    number_sections: true
+    df_print: paged
+    css: estilos.css
+---
+
+Ya te podrás imaginar lo orgulloso que estoy de ti y me alegra un montón que comience un nuevo capítulo en tu vida!
+
+Como tu viaje a Suiza está a la vuelta de la esquina, he pensado que podría ayudarte un poco con el idioma alemán. No te voy a engañar, es un poco complicado, pero seguro que te va a ir genial! :)
+
+<div style="text-align: center;">
+  <img src="https://www.freeworldmaps.net/es/suiza/suiza-mapa.jpg" width="300" height="200">
+</div>
+
+
+Mucha suerte aprendiendo <span style="color:black">al</span><span style="color:red">em</span><span style="color:gold">án</span>! 
+
+He pensado dividir este curso en diferentes niveles, los cuales puedes ver en la barra de arriba. A medida que pase el tiempo, se irán sumando niveles, los cuales espero que te sean de ayuda!
+ 
+_Espero que te ayude_ :)
+
+**Te quiero <3**
+
+<div style="display: flex; justify-content: space-around; align-items: center;">
+
+  <img src="https://upload.wikimedia.org/wikipedia/commons/b/ba/Flag_of_Germany.svg" width="150" height="100">
+
+  <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Flag_of_Austria.svg" width="150" height="100">
+
+  <img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Flag_of_Switzerland.svg" width="150" height="100">
+
+</div>
+
+<div style="display: flex; justify-content: space-around; align-items: center;">
+
+  <img src=https://upload.wikimedia.org/wikipedia/commons/4/47/Flag_of_Liechtenstein.svg  width="150" height="100">
+  
+  <img src=https://upload.wikimedia.org/wikipedia/commons/d/da/Flag_of_Luxembourg.svg  width="150" height="100">
+  
+  <img src=https://upload.wikimedia.org/wikipedia/commons/6/65/Flag_of_Belgium.svg width="150" height="100">
+  

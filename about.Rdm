@@ -1,0 +1,398 @@
+---
+title: "Países con alemán como idioma oficial"
+
+output:
+  html_document:
+    theme: journal          
+    highlight: tango     
+    toc: false              
+    number_sections: true
+    df_print: paged
+    css: estilos.css
+---
+
+**Mapa interactivo de países de habla alemana**
+
+```{r mapa-aleman, echo=FALSE, message=FALSE, warning=FALSE, results='asis'}
+#Librerias
+library(ggplot2)
+library(rworldmap)
+library(RColorBrewer)
+library(plotly)
+
+#Codigo
+worldMap <- getMap()
+Germancountries <- c("Austria",
+                     "Germany",
+                     "Liechtenstein",
+                     "Switzerland",
+                     "Belgium",
+                     "Italy",
+                     "Luxembourg")
+Austria <- "Austria"
+Germany <- "Germany"
+Liechtenstein <- "Liechtenstein"
+Switzerland <- "Switzerland"
+Belgium <- "Belgium"
+Italy <- "Italy"
+Luxemburg <- "Luxembourg"
+
+show1 <- which(worldMap$NAME %in% Austria)
+show2 <- which(worldMap$NAME %in% Germany)
+show3 <- which(worldMap$NAME %in% Liechtenstein)
+show4 <- which(worldMap$NAME %in% Switzerland)
+show5 <- which(worldMap$NAME %in% Belgium)
+show6 <- which(worldMap$NAME %in% Italy)
+show7 <- which(worldMap$NAME %in% Luxemburg)
+
+#### World coordinates ####
+## this will be used as the background and will include non EU countries
+plotCoords <-
+  lapply(seq(worldMap$NAME),
+         function(x) {
+           ## collect long/lat in dataframe
+           df <- lapply(worldMap@polygons[[x]]@Polygons,
+                        function(x) x@coords)
+           df <- do.call("rbind", as.list(df))
+           df <- data.frame(df)
+           
+           ## add geographical name
+           df$region <- as.character(worldMap$NAME[x])
+           if (is.na(worldMap$NAME[x])) df$region <- "NONAME"
+           
+           ## add unique polygon identifier
+           id <-
+             rep(seq_along(worldMap@polygons[[x]]@Polygons),
+                 sapply(worldMap@polygons[[x]]@Polygons,
+                        function(x) nrow(x@coords)))
+           df$group <- paste0(df$region, id)
+           
+           ## add column names and return dataframe
+           colnames(df) <- list("long", "lat", "region", "group")
+           return(df)
+         })
+plotCoords <- do.call("rbind", plotCoords)
+
+## add EU identifier
+plotCoords$EU <- 0
+plotCoords$EU[which(plotCoords$region %in% Germancountries)] <- 1
+
+## for some reason, this group gives a horizontal segment across Europe
+plotCoords <- plotCoords[plotCoords$group != "United States4", ]
+
+
+#### EU coordinates ####
+showCoord1 <-
+  lapply(show1,
+         function(x) {
+           ## collect long/lat in dataframe
+           df <- lapply(worldMap@polygons[[x]]@Polygons,
+                        function(x) x@coords)
+           df <- do.call("rbind", as.list(df))
+           df <- data.frame(df)
+           
+           ## add geographical name
+           df$region <- as.character(worldMap$NAME[x])
+           if (is.na(worldMap$NAME[x])) df$region <- "NONAME"
+           
+           ## add unique polygon identifier
+           id <-
+             rep(seq_along(worldMap@polygons[[x]]@Polygons),
+                 sapply(worldMap@polygons[[x]]@Polygons,
+                        function(x) nrow(x@coords)))
+           df$group <- paste0(df$region, id)
+           
+           ## add column names and return dataframe
+           colnames(df) <- list("long", "lat", "region", "group")
+           return(df)
+         })
+showCoord1 <- do.call("rbind", showCoord1)
+
+showCoord2 <-
+  lapply(show2,
+         function(x) {
+           ## collect long/lat in dataframe
+           df <- lapply(worldMap@polygons[[x]]@Polygons,
+                        function(x) x@coords)
+           df <- do.call("rbind", as.list(df))
+           df <- data.frame(df)
+           
+           ## add geographical name
+           df$region <- as.character(worldMap$NAME[x])
+           if (is.na(worldMap$NAME[x])) df$region <- "NONAME"
+           
+           ## add unique polygon identifier
+           id <-
+             rep(seq_along(worldMap@polygons[[x]]@Polygons),
+                 sapply(worldMap@polygons[[x]]@Polygons,
+                        function(x) nrow(x@coords)))
+           df$group <- paste0(df$region, id)
+           
+           ## add column names and return dataframe
+           colnames(df) <- list("long", "lat", "region", "group")
+           return(df)
+         })
+showCoord2 <- do.call("rbind", showCoord2)
+
+showCoord3 <-
+  lapply(show3,
+         function(x) {
+           ## collect long/lat in dataframe
+           df <- lapply(worldMap@polygons[[x]]@Polygons,
+                        function(x) x@coords)
+           df <- do.call("rbind", as.list(df))
+           df <- data.frame(df)
+           
+           ## add geographical name
+           df$region <- as.character(worldMap$NAME[x])
+           if (is.na(worldMap$NAME[x])) df$region <- "NONAME"
+           
+           ## add unique polygon identifier
+           id <-
+             rep(seq_along(worldMap@polygons[[x]]@Polygons),
+                 sapply(worldMap@polygons[[x]]@Polygons,
+                        function(x) nrow(x@coords)))
+           df$group <- paste0(df$region, id)
+           
+           ## add column names and return dataframe
+           colnames(df) <- list("long", "lat", "region", "group")
+           return(df)
+         })
+showCoord3 <- do.call("rbind", showCoord3)
+
+showCoord4 <-
+  lapply(show4,
+         function(x) {
+           ## collect long/lat in dataframe
+           df <- lapply(worldMap@polygons[[x]]@Polygons,
+                        function(x) x@coords)
+           df <- do.call("rbind", as.list(df))
+           df <- data.frame(df)
+           
+           ## add geographical name
+           df$region <- as.character(worldMap$NAME[x])
+           if (is.na(worldMap$NAME[x])) df$region <- "NONAME"
+           
+           ## add unique polygon identifier
+           id <-
+             rep(seq_along(worldMap@polygons[[x]]@Polygons),
+                 sapply(worldMap@polygons[[x]]@Polygons,
+                        function(x) nrow(x@coords)))
+           df$group <- paste0(df$region, id)
+           
+           ## add column names and return dataframe
+           colnames(df) <- list("long", "lat", "region", "group")
+           return(df)
+         })
+showCoord4 <- do.call("rbind", showCoord4)
+
+showCoord5 <-
+  lapply(show5,
+         function(x) {
+           ## collect long/lat in dataframe
+           df <- lapply(worldMap@polygons[[x]]@Polygons,
+                        function(x) x@coords)
+           df <- do.call("rbind", as.list(df))
+           df <- data.frame(df)
+           
+           ## add geographical name
+           df$region <- as.character(worldMap$NAME[x])
+           if (is.na(worldMap$NAME[x])) df$region <- "NONAME"
+           
+           ## add unique polygon identifier
+           id <-
+             rep(seq_along(worldMap@polygons[[x]]@Polygons),
+                 sapply(worldMap@polygons[[x]]@Polygons,
+                        function(x) nrow(x@coords)))
+           df$group <- paste0(df$region, id)
+           
+           ## add column names and return dataframe
+           colnames(df) <- list("long", "lat", "region", "group")
+           return(df)
+         })
+showCoord5 <- do.call("rbind", showCoord5)
+
+showCoord6 <-
+  lapply(show6,
+         function(x) {
+           ## collect long/lat in dataframe
+           df <- lapply(worldMap@polygons[[x]]@Polygons,
+                        function(x) x@coords)
+           df <- do.call("rbind", as.list(df))
+           df <- data.frame(df)
+           
+           ## add geographical name
+           df$region <- as.character(worldMap$NAME[x])
+           if (is.na(worldMap$NAME[x])) df$region <- "NONAME"
+           
+           ## add unique polygon identifier
+           id <-
+             rep(seq_along(worldMap@polygons[[x]]@Polygons),
+                 sapply(worldMap@polygons[[x]]@Polygons,
+                        function(x) nrow(x@coords)))
+           df$group <- paste0(df$region, id)
+           
+           ## add column names and return dataframe
+           colnames(df) <- list("long", "lat", "region", "group")
+           return(df)
+         })
+showCoord6 <- do.call("rbind", showCoord6)
+
+showCoord7 <-
+  lapply(show7,
+         function(x) {
+           ## collect long/lat in dataframe
+           df <- lapply(worldMap@polygons[[x]]@Polygons,
+                        function(x) x@coords)
+           df <- do.call("rbind", as.list(df))
+           df <- data.frame(df)
+           
+           ## add geographical name
+           df$region <- as.character(worldMap$NAME[x])
+           if (is.na(worldMap$NAME[x])) df$region <- "NONAME"
+           
+           ## add unique polygon identifier
+           id <-
+             rep(seq_along(worldMap@polygons[[x]]@Polygons),
+                 sapply(worldMap@polygons[[x]]@Polygons,
+                        function(x) nrow(x@coords)))
+           df$group <- paste0(df$region, id)
+           
+           ## add column names and return dataframe
+           colnames(df) <- list("long", "lat", "region", "group")
+           return(df)
+         })
+showCoord7 <- do.call("rbind", showCoord7)
+
+
+
+#### Crear showCoords con ambos grupos ####
+showCoord1 <- as.data.frame(showCoord1)
+showCoord2 <- as.data.frame(showCoord2)
+showCoord3 <- as.data.frame(showCoord3)
+showCoord4 <- as.data.frame(showCoord4)
+showCoord5 <- as.data.frame(showCoord5) #6,7
+showCoord5 <- showCoord5[c(4,5,6,7,8), ]
+showCoord6 <- as.data.frame(showCoord6) #61,62,63,64,65,66
+showCoord6 <- showCoord6[c(61,62,63,64,65,66), ]
+showCoord7 <- as.data.frame(showCoord7)
+
+
+all_cols <- union(colnames(showCoord1), 
+                  colnames(showCoord2))
+
+# Añadir columnas faltantes con NA
+for (col in setdiff(all_cols, colnames(showCoord1))) {
+  showCoord1[[col]] <- NA
+}
+for (col in setdiff(all_cols, colnames(showCoord2))) {
+  showCoord2[[col]] <- NA
+}
+for (col in setdiff(all_cols, colnames(showCoord3))) {
+  showCoord3[[col]] <- NA
+}
+for (col in setdiff(all_cols, colnames(showCoord4))) {
+  showCoord4[[col]] <- NA
+}
+for (col in setdiff(all_cols, colnames(showCoord5))) {
+  showCoord5[[col]] <- NA
+}
+for (col in setdiff(all_cols, colnames(showCoord6))) {
+  showCoord6[[col]] <- NA
+}
+for (col in setdiff(all_cols, colnames(showCoord7))) {
+  showCoord7[[col]] <- NA
+}
+
+
+# Ordenar columnas en el mismo orden 
+showCoord1 <- showCoord1[, all_cols]
+showCoord2 <- showCoord2[, all_cols]
+showCoord3 <- showCoord3[, all_cols]
+showCoord4 <- showCoord4[, all_cols]
+showCoord5 <- showCoord5[, all_cols]
+showCoord6 <- showCoord6[, all_cols]
+showCoord7 <- showCoord7[, all_cols]
+
+# Annadir info
+showCoord1$group_type <- "1"
+showCoord2$group_type <- "2"
+showCoord3$group_type <- "3"
+showCoord4$group_type <- "4"
+showCoord5$group_type <- "5"
+showCoord6$group_type <- "6"
+showCoord7$group_type <- "7"
+
+showCoord1$text <- paste0(showCoord1$region, ": Österreich
+                          7,5 Millionen Sprecher
+                          Idioma oficial
+                          89% de la población habla el alemán")
+showCoord2$text <- paste0(showCoord2$region, ": Deutschland
+                          82 Millionen Sprecher
+                          Idioma oficial
+                          95% de la población habla el alemán")
+showCoord3$text <- paste0(showCoord3$region, ": Liechstenstein
+                          40 Tausend Sprecher
+                          Idioma oficial
+                          95% de la población habla el alemán")
+showCoord4$text <- paste0(showCoord4$region, ": Schweiz
+                          4,5 Millionen Sprecher
+                          Una de las 4 lenguas oficiales
+                          63% de la población habla el alemán")
+showCoord5$text <- paste0(showCoord5$region, ": Belgien 
+                          75 Tausend Sprecher
+                          Una de las 3 lenguas oficiales
+                          1% de la población habla el alemán")
+showCoord6$text <- paste0(showCoord6$region, ": Italien (NO OFICIAL)
+                          263 Tausend Sprecher
+                          69,15% de la población de Bolzano
+                          tiene el alemán como lengua materna")
+showCoord7$text <- paste0(showCoord7$region, ": Luxemburg
+                          500 Tausend Sprecher
+                          Una de las 3 lenguas oficiales
+                          78% de la población habla el alemán")
+
+# Combinar
+showCoords <- rbind(showCoord1, showCoord2, showCoord3, 
+                    showCoord4, showCoord5, showCoord6,
+                    showCoord7)
+
+## FIGURE 1
+tiff("Fig1.tiff", 6, 6, units = "in", res = 300)
+
+#png("Fig1.png", 6, 6, units = "in", res = 300)
+g <- ggplot() +
+  # Mapa base
+  geom_polygon(
+    data = plotCoords,
+    aes(x = long, y = lat, group = group),
+    fill = "#F0F8FF", colour = "white", size = 0.1
+  ) +
+  # Países destacados con color según grupo
+  geom_polygon(
+    data = showCoords,
+    aes(x = long, y = lat, group = group, fill = group_type, text = text),
+    colour = "black", size = 0.2
+  ) +
+  # Colores manuales para cada grupo
+  scale_fill_manual(values = c("1" = "#EF3340", 
+                               "2" = "#000000",
+                               "3" = "#003DA5",
+                               "4" = "#DA291C",
+                               "5" = "#FFCD00",
+                               "6" = "#008C45",
+                               "7" = "#51ADDA")) +
+  coord_fixed(xlim = c(5, 17), ylim = c(46, 56)) +
+  theme_minimal() +
+  theme(
+    legend.title = element_blank(),
+    legend.position = "none",
+    panel.background = element_rect(fill = "#E6F0FA"),
+    panel.grid = element_blank(),
+    axis.title = element_blank(),
+    axis.text = element_blank(),
+    axis.ticks = element_blank(),
+  )
+
+# Interactivo con plotly
+ggplotly(g, tooltip = "text")
